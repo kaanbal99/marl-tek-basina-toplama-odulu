@@ -1,0 +1,7 @@
+game,method,joint,mean_payoff
+climbing,IQL,bb:19;bc:1,6.95
+climbing,QMIX,bb:19;bc:1,6.95
+climbing,VDN,bb:20,7.0
+easy,IQL,aa:20,10.0
+easy,QMIX,aa:20,10.0
+easy,VDN,aa:20,10.0
